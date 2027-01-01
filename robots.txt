@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amirmhkr85-ops.github.io/sitemap.xml
